@@ -37,5 +37,8 @@ foreach ($points as $point) {
     $length ++;
 }
 $sum = ($sum / $length);
-echo $sum
+echo $sum;
 ?>
+<br>
+<br>
+<h1>část E</h1>
